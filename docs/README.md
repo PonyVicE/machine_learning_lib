@@ -1,1 +1,1 @@
-# machine_learning_lib
+# machine_learning_lib (release)
